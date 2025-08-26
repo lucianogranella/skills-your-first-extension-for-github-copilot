@@ -1,11 +1,15 @@
 # Visão Geral da Escola
 
-Esta é uma visão geral da escola de ensino médio para que os professores possam descrever suas necessidades de forma mais natural.
+Este é um panorama da escola de ensino médio para que os instrutores possam descrever suas necessidades de forma mais natural.
 
-- O nome da escola é "Escola de Ensino Médio Mergington"
-- A escola é pública e está localizada em Mergington, Flórida.
-- É reconhecida por unir, na prática, artes e ciências.
-- Atende do 9º ao 12º ano, com cerca de 100 a 150 alunos por série.
+- O nome da escola é "Mergington High School"
+- A escola é uma escola pública em Mergington, Flórida.
+- O lema da escola é "Branch out and grow".
+- Atende do 9º ao 12º ano e normalmente tem de 100 a 150 alunos por série.
+
+- O ano letivo começa em agosto e termina em maio.
+- São 3 trimestres por ano.
+- Existe um 4º ciclo de verão, mas ele é opcional.
 
 ## Identidade Visual
 
@@ -22,3 +26,4 @@ Esta é uma visão geral da escola de ensino médio para que os professores poss
 ## História
 
 A escola foi fundada em 2008 com apenas 4 funcionários.
+teste
